@@ -1,4 +1,5 @@
 const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const ROOT_URL = API_BASE.replace(/\/api\/?$/, '');
 
 const handleResponse = async (response) => {
   const contentType = response.headers.get('content-type');
@@ -23,7 +24,7 @@ const handleResponse = async (response) => {
 export const api = {
   // Check API health and diagnostics
   async checkHealth() {
-    const res = await fetch('http://localhost:5000/health');
+    const res = await fetch(`${ROOT_URL}/health`);
     return handleResponse(res);
   },
 

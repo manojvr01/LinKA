@@ -51,6 +51,7 @@ export const createShortLink = async ({ originalUrl, customAlias, expiresAt, bas
   const qrCode = await generateQRCode(fullShortUrl);
 
   const linkData = {
+    _id: newLink._id,
     id: newLink._id,
     originalUrl: newLink.originalUrl,
     shortCode: newLink.shortCode,

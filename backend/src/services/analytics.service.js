@@ -42,9 +42,11 @@ export const recordClickEvent = async ({ link, req }) => {
       req.socket.remoteAddress ||
       '127.0.0.1';
 
+    const linkIdentifier = link._id || link.id;
+
     // 1. Create analytics record in MongoDB
     await Analytics.create({
-      linkId: link._id,
+      linkId: linkIdentifier,
       shortCode: link.shortCode,
       ip,
       userAgent: rawUa.slice(0, 300),
@@ -57,7 +59,7 @@ export const recordClickEvent = async ({ link, req }) => {
     });
 
     // 2. Atomically increment click count on the link
-    await Link.findByIdAndUpdate(link._id, { $inc: { clicksCount: 1 } });
+    await Link.findByIdAndUpdate(linkIdentifier, { $inc: { clicksCount: 1 } });
 
     // 3. Invalidate Redis cache so updated click count shows up
     await cacheDel(`link:${link.shortCode}`);
