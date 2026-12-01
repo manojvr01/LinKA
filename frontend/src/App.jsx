@@ -70,7 +70,8 @@ export default function App() {
         <div className="absolute inset-0 bg-grid-pattern" />
         <div className="absolute -top-48 -left-32 w-[34rem] h-[34rem] bg-breaker-bay-500/20 rounded-full blur-[120px]" />
         <div className="absolute -top-24 right-[-6rem] w-[30rem] h-[30rem] bg-sky-500/15 rounded-full blur-[120px]" />
-        <div className="absolute top-[42%] left-1/2 -translate-x-1/2 w-[38rem] h-[22rem] bg-indigo-500/10 rounded-full blur-[130px]" />
+        <div className="absolute top-[38%] left-1/2 -translate-x-1/2 w-[38rem] h-[22rem] bg-indigo-500/10 rounded-full blur-[130px]" />
+        <div className="absolute -bottom-24 right-1/4 w-[24rem] h-[24rem] bg-golden-grass-500/10 rounded-full blur-[130px]" />
         <div className="absolute -bottom-32 left-1/4 w-[26rem] h-[26rem] bg-emerald-500/10 rounded-full blur-[120px]" />
       </div>
 
@@ -81,13 +82,13 @@ export default function App() {
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 relative z-10">
         {/* Hero title */}
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gradient-to-r from-breaker-bay-500/15 via-sky-500/10 to-indigo-500/15 border border-breaker-bay-400/25 text-xs font-medium text-breaker-bay-200 mb-4 shadow-sm">
-            <span className="w-1.5 h-1.5 rounded-full bg-gradient-to-r from-breaker-bay-300 to-sky-400" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gradient-to-r from-breaker-bay-500/15 via-golden-grass-500/10 to-sky-500/15 border border-breaker-bay-400/25 text-xs font-medium text-breaker-bay-200 mb-4 shadow-sm">
+            <span className="w-1.5 h-1.5 rounded-full bg-gradient-to-r from-breaker-bay-300 to-golden-grass-400" />
             High-Throughput Redis Cache-Aside & Rate Limiting
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight sm:leading-none mb-3">
             Short Links. <br />
-            <span className="bg-gradient-to-r from-breaker-bay-200 via-sky-300 to-indigo-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-breaker-bay-200 via-sky-300 to-golden-grass-300 bg-clip-text text-transparent">
               Smarter Real-time Insights.
             </span>
           </h1>

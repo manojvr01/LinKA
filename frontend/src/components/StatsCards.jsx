@@ -28,9 +28,9 @@ export const StatsCards = ({ totalLinks, totalClicks, redisStatus }) => {
       value: avgClicks,
       change: 'Engagement score',
       icon: Zap,
-      color: 'text-amber-400',
-      bg: 'bg-amber-500/10',
-      border: 'border-amber-500/20',
+      color: 'text-golden-grass-400',
+      bg: 'bg-golden-grass-500/10',
+      border: 'border-golden-grass-500/20',
     },
     {
       label: 'Rate Limiter & Shield',

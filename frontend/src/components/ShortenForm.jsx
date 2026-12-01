@@ -80,7 +80,7 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
 
   return (
     <div className="w-full mb-10">
-      <div className="relative p-[1.5px] rounded-3xl bg-gradient-to-r from-breaker-bay-500/40 via-sky-500/30 to-indigo-500/35 shadow-2xl shadow-breaker-bay-950/60">
+      <div className="relative p-[1.5px] rounded-3xl bg-gradient-to-r from-breaker-bay-500/40 via-golden-grass-400/25 to-sky-500/35 shadow-2xl shadow-breaker-bay-950/60">
         <div className="bg-slate-900/90 backdrop-blur-2xl p-6 sm:p-8 rounded-[22.5px]">
           {!createdLink ? (
             <form onSubmit={handleSubmit}>
@@ -188,7 +188,7 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
                   </>
                 ) : (
                   <>
-                    <Sparkles className="w-4 h-4 text-breaker-bay-100" />
+                    <Sparkles className="w-4 h-4 text-golden-grass-200" />
                     <span>Create LinKa Short URL</span>
                     <ArrowRight className="w-4 h-4 transform group-hover:translate-x-0.5 transition-transform" />
                   </>

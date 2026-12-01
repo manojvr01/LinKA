@@ -17,7 +17,7 @@ export const Navbar = ({ healthStatus }) => {
           <div>
             <div className="flex items-center gap-2">
               <span className="text-xl font-bold tracking-tight text-white">LinKa</span>
-              <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-500/10 text-brand-400 border border-brand-500/20">
+              <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-golden-grass-500/10 text-golden-grass-300 border border-golden-grass-500/25">
                 v1.0 Pro
               </span>
             </div>
@@ -29,7 +29,7 @@ export const Navbar = ({ healthStatus }) => {
         <div className="flex items-center gap-3">
           {/* Redis Badge */}
           <div className="hidden md:flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs">
-            <Zap className={`w-3.5 h-3.5 ${isRedisCluster ? 'text-amber-400' : 'text-breaker-bay-400'}`} />
+            <Zap className={`w-3.5 h-3.5 ${isRedisCluster ? 'text-golden-grass-400' : 'text-breaker-bay-400'}`} />
             <span className="text-slate-400">Cache:</span>
             <span className="font-medium text-slate-200">{redisType}</span>
           </div>
