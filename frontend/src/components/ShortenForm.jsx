@@ -80,7 +80,7 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
 
   return (
     <div className="w-full mb-10">
-      <div className="relative p-[1.5px] rounded-3xl bg-gradient-to-r from-breaker-bay-500/40 via-golden-grass-400/25 to-sky-500/35 shadow-2xl shadow-breaker-bay-950/60">
+      <div className="relative p-[1.5px] rounded-3xl bg-gradient-to-r from-golden-grass-500/40 via-amber-500/25 to-sky-500/35 shadow-2xl shadow-slate-950/80">
         <div className="bg-slate-900/90 backdrop-blur-2xl p-6 sm:p-8 rounded-[22.5px]">
           {!createdLink ? (
             <form onSubmit={handleSubmit}>
@@ -179,7 +179,7 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
               <button
                 type="submit"
                 disabled={loading || !url.trim()}
-                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-breaker-bay-600 via-teal-500 to-sky-600 hover:from-breaker-bay-500 hover:via-teal-400 hover:to-sky-500 text-white font-semibold text-sm shadow-lg shadow-breaker-bay-500/25 flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed group"
+                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-golden-grass-600 via-amber-600 to-orange-600 hover:from-golden-grass-500 hover:via-amber-500 hover:to-orange-500 text-white font-semibold text-sm shadow-lg shadow-golden-grass-500/20 flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed group"
               >
                 {loading ? (
                   <>
