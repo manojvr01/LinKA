@@ -11,7 +11,7 @@ export const Navbar = ({ healthStatus }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Brand */}
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 via-indigo-500 to-purple-400 flex items-center justify-center shadow-lg shadow-brand-500/20 ring-1 ring-white/20">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-breaker-bay-600 via-breaker-bay-500 to-breaker-bay-300 flex items-center justify-center shadow-lg shadow-breaker-bay-500/20 ring-1 ring-white/20">
             <Link2 className="w-5 h-5 text-white transform -rotate-45" />
           </div>
           <div>
@@ -29,7 +29,7 @@ export const Navbar = ({ healthStatus }) => {
         <div className="flex items-center gap-3">
           {/* Redis Badge */}
           <div className="hidden md:flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs">
-            <Zap className={`w-3.5 h-3.5 ${isRedisCluster ? 'text-amber-400' : 'text-purple-400'}`} />
+            <Zap className={`w-3.5 h-3.5 ${isRedisCluster ? 'text-amber-400' : 'text-breaker-bay-400'}`} />
             <span className="text-slate-400">Cache:</span>
             <span className="font-medium text-slate-200">{redisType}</span>
           </div>

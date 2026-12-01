@@ -179,7 +179,7 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
               <button
                 type="submit"
                 disabled={loading || !url.trim()}
-                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-brand-600 to-indigo-600 hover:from-brand-500 hover:to-indigo-500 text-white font-semibold text-sm shadow-lg shadow-brand-500/25 flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed group"
+                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-breaker-bay-600 to-breaker-bay-500 hover:from-breaker-bay-500 hover:to-breaker-bay-400 text-white font-semibold text-sm shadow-lg shadow-breaker-bay-500/25 flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed group"
               >
                 {loading ? (
                   <>
@@ -188,7 +188,7 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
                   </>
                 ) : (
                   <>
-                    <Sparkles className="w-4 h-4 text-purple-200" />
+                    <Sparkles className="w-4 h-4 text-breaker-bay-100" />
                     <span>Create LinKa Short URL</span>
                     <ArrowRight className="w-4 h-4 transform group-hover:translate-x-0.5 transition-transform" />
                   </>

@@ -1,3 +1,17 @@
+const breakerBay = {
+  50: '#f3faf8',
+  100: '#d8efea',
+  200: '#b0dfd6',
+  300: '#80c8bd',
+  400: '#51a399',
+  500: '#3c9087',
+  600: '#2e736d',
+  700: '#285d59',
+  800: '#244b49',
+  900: '#21403e',
+  950: '#0f2424',
+};
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -7,20 +21,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        brand: {
-          50: '#f5f3ff',
-          100: '#ede9fe',
-          200: '#ddd6fe',
-          300: '#c4b5fd',
-          400: '#a78bfa',
-          500: '#8b5cf6',
-          600: '#7c3aed',
-          700: '#6d28d9',
-          800: '#5b21b6',
-          900: '#4c1d95',
-        },
+        'breaker-bay': breakerBay,
+        brand: breakerBay,
       },
     },
   },
   plugins: [],
-}
+};
