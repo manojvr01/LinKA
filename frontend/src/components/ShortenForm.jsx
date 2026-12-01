@@ -80,8 +80,8 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
 
   return (
     <div className="w-full mb-10">
-      <div className="relative p-1 rounded-3xl bg-gradient-to-b from-brand-500/20 via-slate-800/40 to-slate-900/60 shadow-2xl">
-        <div className="bg-slate-900/90 backdrop-blur-2xl p-6 sm:p-8 rounded-[22px] border border-slate-800">
+      <div className="relative p-[1.5px] rounded-3xl bg-gradient-to-r from-breaker-bay-500/40 via-sky-500/30 to-indigo-500/35 shadow-2xl shadow-breaker-bay-950/60">
+        <div className="bg-slate-900/90 backdrop-blur-2xl p-6 sm:p-8 rounded-[22.5px]">
           {!createdLink ? (
             <form onSubmit={handleSubmit}>
               <div className="mb-4">
@@ -179,7 +179,7 @@ export const ShortenForm = ({ onLinkCreated, onShowQr }) => {
               <button
                 type="submit"
                 disabled={loading || !url.trim()}
-                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-breaker-bay-600 to-breaker-bay-500 hover:from-breaker-bay-500 hover:to-breaker-bay-400 text-white font-semibold text-sm shadow-lg shadow-breaker-bay-500/25 flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed group"
+                className="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-breaker-bay-600 via-teal-500 to-sky-600 hover:from-breaker-bay-500 hover:via-teal-400 hover:to-sky-500 text-white font-semibold text-sm shadow-lg shadow-breaker-bay-500/25 flex items-center justify-center gap-2 transition-all disabled:opacity-50 disabled:cursor-not-allowed group"
               >
                 {loading ? (
                   <>

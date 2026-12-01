@@ -7,11 +7,11 @@ export const Navbar = ({ healthStatus }) => {
   const isRedisCluster = healthStatus?.diagnostics?.caching?.connected;
 
   return (
-    <header className="border-b border-slate-800/80 bg-slate-950/60 backdrop-blur-xl sticky top-0 z-40">
+    <header className="border-b border-slate-800/70 bg-[#060913]/75 backdrop-blur-xl sticky top-0 z-40">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Brand */}
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-breaker-bay-600 via-breaker-bay-500 to-breaker-bay-300 flex items-center justify-center shadow-lg shadow-breaker-bay-500/20 ring-1 ring-white/20">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-breaker-bay-500 via-sky-500 to-indigo-500 flex items-center justify-center shadow-lg shadow-breaker-bay-500/20 ring-1 ring-white/20">
             <Link2 className="w-5 h-5 text-white transform -rotate-45" />
           </div>
           <div>
